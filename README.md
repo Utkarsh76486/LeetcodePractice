@@ -18,6 +18,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -183,6 +184,7 @@
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2409-count-days-spent-together](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -199,6 +201,7 @@
 |  |
 | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1991-find-the-middle-index-in-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
