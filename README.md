@@ -76,6 +76,7 @@
 | [2716-minimize-string-length](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2716-minimize-string-length) |
 | [3174-clear-digits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -159,6 +160,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
