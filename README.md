@@ -188,6 +188,7 @@
 ## Math
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1323-maximum-69-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1323-maximum-69-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -215,4 +216,24 @@
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3364-minimum-positive-sum-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
