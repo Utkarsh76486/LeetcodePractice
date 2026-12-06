@@ -77,6 +77,7 @@
 | [3174-clear-digits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3884-first-matching-character-from-both-ends) |
+| [4102-count-valid-substrings-i](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/4102-count-valid-substrings-i) |
 ## Stack
 |  |
 | ------- |
@@ -151,6 +152,7 @@
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2778-sum-of-squares-of-special-elements) |
+| [4102-count-valid-substrings-i](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/4102-count-valid-substrings-i) |
 ## Two Pointers
 |  |
 | ------- |
