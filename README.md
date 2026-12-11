@@ -158,6 +158,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [1925-count-square-sum-triples](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [4102-count-valid-substrings-i](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/4102-count-valid-substrings-i) |
 ## Two Pointers
@@ -204,6 +205,7 @@
 | [1323-maximum-69-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1323-maximum-69-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1925-count-square-sum-triples](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1925-count-square-sum-triples) |
 | [2409-count-days-spent-together](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
