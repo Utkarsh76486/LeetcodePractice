@@ -59,6 +59,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0072-edit-distance) |
 | [0509-fibonacci-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0907-sum-of-subarray-minimums) |
@@ -201,6 +202,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0292-nim-game) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0509-fibonacci-number) |
@@ -262,5 +264,6 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
