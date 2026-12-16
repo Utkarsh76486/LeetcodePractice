@@ -15,6 +15,7 @@
 | [0682-baseball-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0907-sum-of-subarray-minimums) |
 | [0977-squares-of-a-sorted-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0977-squares-of-a-sorted-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -62,6 +63,7 @@
 | [0070-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0072-edit-distance) |
 | [0509-fibonacci-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0907-sum-of-subarray-minimums) |
 ## String
 |  |
