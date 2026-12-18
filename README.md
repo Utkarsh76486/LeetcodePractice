@@ -62,6 +62,7 @@
 | [0055-jump-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0072-edit-distance) |
+| [0338-counting-bits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0907-sum-of-subarray-minimums) |
@@ -188,6 +189,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0389-find-the-difference) |
 ## Pigeonhole Principle
 |  |
