@@ -6,6 +6,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0055-jump-game) |
+| [0198-house-robber](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0198-house-robber) |
 | [0287-find-the-duplicate-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -63,6 +64,7 @@
 | [0055-jump-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0072-edit-distance) |
+| [0198-house-robber](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/0746-min-cost-climbing-stairs) |
