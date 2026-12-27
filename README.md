@@ -101,6 +101,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3894-traffic-signal-color) |
 | [4102-count-valid-substrings-i](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/4102-count-valid-substrings-i) |
 ## Stack
 |  |
@@ -176,6 +177,7 @@
 | [3360-stone-removal-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -237,6 +239,7 @@
 | [3360-stone-removal-game](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Utkarsh76486/LeetcodePractice/tree/master/3894-traffic-signal-color) |
 ## Binary Indexed Tree
 |  |
 | ------- |
